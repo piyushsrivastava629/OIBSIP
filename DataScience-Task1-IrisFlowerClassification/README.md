@@ -35,4 +35,4 @@ Logistic Regression performed best, with 1 error in 30 test samples. All three m
 ![Logistic Regression confusion matrix](4_logistic_regression_confusion_matrix.png)
 
 ## How to run
-Open `Iris_Flower_Classification.ipynb` in Jupyter or Google Colab and run all cells.
+Streamlit App link : https://oibsip-duzhehynuvja4jbizr4chb.streamlit.app/
